@@ -28,3 +28,6 @@ ln -s cocos2d-x/Cocos2dxDownloader.java
 
 3. copy ảnh close.png vào thư mục như hình bên dưới
 <img width="320" alt="close" src="https://cloud.githubusercontent.com/assets/6611502/24273161/7c054ba0-1053-11e7-9f15-bfd4fa27dbf6.png">
+
+4. và làm thêm các bước ở đây nữa
+https://github.com/MaVuong/TestCocosJS/tree/develop/NativeLib
