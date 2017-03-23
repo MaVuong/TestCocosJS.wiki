@@ -14,10 +14,10 @@
 thực hiện
 
 cd tới thư mục /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ trên termial và gõ các lệnh sau
-
+```
 1. rm -f AppController.mm
 2. ln -s /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ios/AppController.mm
-
+```
 
 5. mở file **/build/jsb-binary/main.js** thêm dòng sau vào cuối file
 
