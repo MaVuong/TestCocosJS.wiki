@@ -54,3 +54,9 @@ https://github.com/MaVuong/TestCocosJS/blob/develop/build/keystore.jks
 **key**: mykey
 
 **password**: 123123
+
+6. mở file **/build/jsb-binary/main.js** thêm dòng sau vào cuối file
+
+var NativeMobile = require('NativeMobile');
+
+phần này phục vụ cho việc callback download
