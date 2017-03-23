@@ -48,6 +48,9 @@ hellojavascript/main.cpp \
 ```
 
 5. sử dụng file keystore sau để build
+
 https://github.com/MaVuong/TestCocosJS/blob/develop/build/keystore.jks
-key: mykey
-password: 123123
+
+**key**: mykey
+
+**password**: 123123
