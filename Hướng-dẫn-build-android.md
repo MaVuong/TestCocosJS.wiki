@@ -29,11 +29,17 @@ ln -s cocos2d-x/Cocos2dxDownloader.java
 3. copy ảnh close.png vào thư mục như hình bên dưới
 <img width="320" alt="close" src="https://cloud.githubusercontent.com/assets/6611502/24273161/7c054ba0-1053-11e7-9f15-bfd4fa27dbf6.png">
 
-4. copy 2 file DownloadCPlus.cpp & DownloadCPlus.hpp và thư mục build/jsb-binary/frameworks/runtime-src/Classes
-
+4. link các file sau vào thư mục **/build/jsb-binary/frameworks/runtime-src/Classes**
+```
+CardData.cpp
+CardData.h
+DownloadCPlus.cpp
+DownloadCPlus.hpp
+```
 5. sửa file build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/jni/Android.mk add thêm dòng
 ```
 ../../../Classes/DownloadCPlus.cpp
+../../../Classes/CardData.cpp
 ```
 VD: 
 ```
@@ -44,7 +50,8 @@ hellojavascript/main.cpp \
 ../../../Classes/jsb_anysdk_basic_conversions.cpp \
 ../../../Classes/manualanysdkbindings.cpp \
 ../../../Classes/jsb_anysdk_protocols_auto.cpp \
-⇒ ../../../Classes/DownloadCPlus.cpp
+⇒ ../../../Classes/DownloadCPlus.cpp \
+⇒ ../../../Classes/CardData.cpp
 ```
 
 5. sử dụng file keystore sau để build
@@ -109,3 +116,55 @@ phần này phục vụ cho việc callback download
 </manifest>
 
 ```
+
+8. cài đặt nội dung video cho card A - D đi theo file build luôn
+
+download file **videocard.zip** tại đây 
+
+https://drive.google.com/file/d/0B8oTcxPdvyigaFdHSVVwdFZ0Ums/view?usp=sharing
+
+copy vào thư mục **/build/jsb-binary**
+
+<img width="199" alt="screen shot 2017-03-25 at 5 53 23 pm" src="https://cloud.githubusercontent.com/assets/6611502/24321648/fba9c4a4-1183-11e7-8eb7-fee07d7d5f88.png">
+
+để add được file videocard.zip vào file build android phải sửa file **/build/jsb-binary/frameworks/runtime-src/proj.android-studio/build-cfg.json**
+
+thêm đoạn code này vào phần **copy_resources**
+```
+{
+    "from": "../../../videocard.zip",
+    "to": ""
+}
+```
+VD: 
+```
+"copy_resources": [ 
+        {
+            "from": "../../../src",
+            "to": "src"
+        },
+        {
+            "from": "../../../res",
+            "to": "res"
+        },
+        {
+            "from": "../../../main.js",
+            "to": ""
+        },
+        {
+            "from": "../../../videocard.zip",
+            "to": ""
+        }
+    ],
+```
+
+chạy lệnh sau để build 
+```
+cocos compile -p android -m release --android-studio --no-apk
+```
+
+sau khi chạy xong lệnh trên file videocard.zip mới được add vào file build thành công
+
+tham khảo thêm tại link này
+
+http://discuss.cocos2d-x.org/t/android-getdatafromfile-can-resources-be-in-sub-folders-e-g-resources-subfolder-filename/21284/2
