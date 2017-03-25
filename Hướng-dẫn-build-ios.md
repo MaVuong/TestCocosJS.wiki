@@ -10,16 +10,8 @@
 <img width="794" alt="compiler_flag" src="https://cloud.githubusercontent.com/assets/6611502/24272832/a4b6681a-1051-11e7-87f6-60edd57beef0.png">
 
 
-4. link file **/NativeLib/cocos2d-x/ios/AppController.mm** vào đường dẫn sau
+4. kéo thả file **/NativeLib/cocos2d-x/ios/AppController.mm** vào đường dẫn sau
 /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ios/AppController.mm
-
-thực hiện
-
-cd tới thư mục /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ trên termial và gõ các lệnh sau
-```
-1. rm -f AppController.mm
-2. ln -s /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ios/AppController.mm
-```
 
 5. cài đặt nội dung video cho card A - D đi theo file build luôn
 
