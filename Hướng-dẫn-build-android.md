@@ -168,3 +168,18 @@ sau khi chạy xong lệnh trên file videocard.zip mới được add vào file
 tham khảo thêm tại link này
 
 http://discuss.cocos2d-x.org/t/android-getdatafromfile-can-resources-be-in-sub-folders-e-g-resources-subfolder-filename/21284/2
+
+
+# verify inapp
+
+tải thư viện [android-async-http-1.4.9.jar.zip](https://github.com/MaVuong/TestCocosJS/files/874012/android-async-http-1.4.9.jar.zip) xuống, giải nén và copy file jar vào thư mục **/build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/libs**
+
+sửa file: **/build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/build.gradle**
+
+thêm cấu hình multiDexEnabled = true để thì mới build được
+
+```
+defaultConfig {
+     multiDexEnabled true
+}
+```
