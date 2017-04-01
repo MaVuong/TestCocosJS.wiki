@@ -10,8 +10,12 @@
 <img width="794" alt="compiler_flag" src="https://cloud.githubusercontent.com/assets/6611502/24272832/a4b6681a-1051-11e7-87f6-60edd57beef0.png">
 
 
-4. kéo thả file **/NativeLib/cocos2d-x/ios/AppController.mm** vào đường dẫn sau
+4. kéo thả file **/NativeLib/cocos2d-x/ios/AppController.mm** và **/NativeLib/cocos2d-x/ios/AppController.h** vào đường dẫn tương tứng sau
+```
 /build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ios/AppController.mm
+/build/jsb-binary/frameworks/runtime-src/proj.ios_mac/ios/AppController.h
+
+```
 
 5. cài đặt nội dung video cho card A - D đi theo file build luôn
 
@@ -29,3 +33,14 @@ kéo vào project để đâu cũng được
 var NativeMobile = require('NativeMobile');
 
 phần này phục vụ cho việc callback download
+
+7. vào **Project settings** tìm tới **User header search path** add thêm 2 dòng vào đấy
+
+```
+/Applications/CocosCreator.app/Contents/Resources/cocos2d-x
+/Applications/CocosCreator.app/Contents/Resources/cocos2d-x/GUI
+```
+
+Xem hình bên dưới: 
+
+<img width="848" alt="screen shot 2017-04-01 at 1 43 03 pm" src="https://cloud.githubusercontent.com/assets/6611502/24576172/33b47f30-16e1-11e7-8a3c-4020a72f1e34.png">
