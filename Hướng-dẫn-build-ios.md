@@ -21,7 +21,7 @@
 
 download file **videocard.zip** tại đây 
 
-https://drive.google.com/file/d/0B8oTcxPdvyigaFdHSVVwdFZ0Ums/view?usp=sharing
+https://drive.google.com/file/d/0B8oTcxPdvyigNlJmQ1dnZWdwMUk/view?usp=sharing
 
 kéo vào project để đâu cũng được
 
