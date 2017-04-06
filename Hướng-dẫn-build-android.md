@@ -169,6 +169,18 @@ tham khảo thêm tại link này
 
 http://discuss.cocos2d-x.org/t/android-getdatafromfile-can-resources-be-in-sub-folders-e-g-resources-subfolder-filename/21284/2
 
+9. cấu hình Inapp purchase
+
+Edit file **/NativeLib/AndroidLib/src/org/cocos2dx/javascript/SmIAB.java**
+tìm đoạn code sau và thay thế gói mua bán tương ứng
+```
+static final String product_id = "com.sonman.inappdemo.goi9";
+```
+
+tìm đoạn code sau để thay public key của app
+```
+private static String base64EncodedPublicKey = "MIIBIjANBgkqhkiG9w0...";
+```
 
 # verify inapp
 
