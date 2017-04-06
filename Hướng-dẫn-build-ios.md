@@ -48,3 +48,11 @@ phần này phục vụ cho việc callback download
 Xem hình bên dưới: 
 
 <img width="848" alt="screen shot 2017-04-01 at 1 43 03 pm" src="https://cloud.githubusercontent.com/assets/6611502/24576172/33b47f30-16e1-11e7-8a3c-4020a72f1e34.png">
+
+8. cấu hình Inapp purchase 
+edit file: **/NativeLib/iOSLib/inapp_bridge/SmIAB.mm**
+
+trong hàm **+(void)IABInit** tìm tới đoạn code sau và thay thế package mong muốn
+```
+NSSet* dataSet = [[NSSet alloc] initWithObjects:@"com.vkids.abcsong.fullcontent", nil];
+```
