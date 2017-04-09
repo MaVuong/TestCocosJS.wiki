@@ -29,12 +29,12 @@ ln -s cocos2d-x/Cocos2dxDownloader.java
 3. copy ảnh close.png vào thư mục như hình bên dưới
 <img width="320" alt="close" src="https://cloud.githubusercontent.com/assets/6611502/24273161/7c054ba0-1053-11e7-9f15-bfd4fa27dbf6.png">
 
-4. link các file sau vào thư mục **/build/jsb-binary/frameworks/runtime-src/Classes**
+4. link thư mục **/NativeLib/Classes** tới thư mục sau **/build/jsb-binary/frameworks/runtime-src/Classes**
+
 ```
-CardData.cpp
-CardData.h
-DownloadCPlus.cpp
-DownloadCPlus.hpp
+cd /build/jsb-binary/frameworks/runtime-src
+rm -rf Classes
+ln -s /NativeLib/Classes
 ```
 5. sửa file build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/jni/Android.mk add thêm dòng
 ```
@@ -180,6 +180,32 @@ static final String product_id = "com.sonman.inappdemo.goi9";
 tìm đoạn code sau để thay public key của app
 ```
 private static String base64EncodedPublicKey = "MIIBIjANBgkqhkiG9w0...";
+```
+
+10. tìm kiếm trong code, xoá hết tất cả những chỗ nào có dính dáng tới **anysdk** và **SDKManager**
+
+thay thế nội dung của file: /proj.android-studio/app/jni/hellojavascript/main.cpp
+
+```
+#include "AppDelegate.h"
+#include "cocos2d.h"
+#include "platform/android/jni/JniHelper.h"
+#include <jni.h>
+#include <android/log.h>
+
+#define  LOG_TAG    "main"
+#define  LOGD(...)  __android_log_print(ANDROID_LOG_DEBUG,LOG_TAG,__VA_ARGS__)
+
+using namespace cocos2d;
+
+void cocos_android_app_init (JNIEnv* env) {
+    LOGD("cocos_android_app_init");
+    AppDelegate *pAppDelegate = new AppDelegate();
+#if PACKAGE_AS
+    JavaVM* vm;
+    env->GetJavaVM(&vm);
+#endif
+}
 ```
 
 # verify inapp
