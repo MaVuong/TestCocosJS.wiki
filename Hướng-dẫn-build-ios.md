@@ -59,4 +59,4 @@ trong hàm **+(void)IABInit** tìm tới đoạn code sau và thay thế package
 NSArray *inapps = [NSArray arrayWithObjects:@"com.vkids.abcsong.fullcontent", @"com.vkids.abcsong.fullcontent_original", nil];
 ```
 
-9. sử dụng icon ở thư mục: **/icon/ios**
+9. sử dụng splashscene và icon ở thư mục: **/icon/ios**
