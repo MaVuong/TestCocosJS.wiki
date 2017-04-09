@@ -221,3 +221,6 @@ defaultConfig {
      multiDexEnabled true
 }
 ```
+
+# icon app
+copy toàn bộ thư mục ở thư mục: **/icon/android** replace vào thư mục **/build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/res**
