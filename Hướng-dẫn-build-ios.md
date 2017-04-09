@@ -1,5 +1,7 @@
-1. kéo toàn bộ thư mục **NativeLib/iOSLib** và **Common** vào project
-<img width="258" alt="ios" src="https://cloud.githubusercontent.com/assets/6611502/24273308/2dbf90bc-1054-11e7-9cf0-44bcc88b9ba0.png">
+0. tìm kiếm tất cả trong code, chỗ nào liên quan tới **anysdk** xoá sạch
+
+1. kéo toàn bộ thư mục **NativeLib/iOSLib**, **Common**, và **Classes** vào project
+<img width="235" alt="screen shot 2017-04-09 at 3 50 28 pm" src="https://cloud.githubusercontent.com/assets/6611502/24836061/4d717804-1d3c-11e7-80db-96f20f2846a3.png">
 
 
 2. add thư viện cần thiết
@@ -54,5 +56,7 @@ edit file: **/NativeLib/iOSLib/inapp_bridge/SmIAB.mm**
 
 trong hàm **+(void)IABInit** tìm tới đoạn code sau và thay thế package mong muốn
 ```
-NSSet* dataSet = [[NSSet alloc] initWithObjects:@"com.vkids.abcsong.fullcontent", nil];
+NSArray *inapps = [NSArray arrayWithObjects:@"com.vkids.abcsong.fullcontent", @"com.vkids.abcsong.fullcontent_original", nil];
 ```
+
+9. sử dụng icon ở thư mục: **/icon/ios**
