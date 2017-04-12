@@ -15,6 +15,10 @@
 
 	2.1. [api/index/rate-GET](#apiindexrate-get)
 
+3. [Download](#download)
+
+	3.1. [api/download-POST](#apidownload-post)
+
 
 
 ## Receipt
@@ -94,6 +98,35 @@ Request method: **GET**
 **Sample data**
 ```javascript
 {"status": 1, "rate": 1}
+```
+--
+
+## Download
+download API
+### api/download [POST]
+*download card data*
+
+Request method: **POST**
+
+**Argument**
+
+|Name|Type|Header|Require|Descriptions|
+|:---|:---|:---:|:---:|:---|
+|filename|string|||e7ba5ff83a85e414ece584b0cce3319fd05708d9c9f6612abeb229a37603c02e|
+
+**Return value**
+
+|Name|Type|Descriptions|
+|:---|:---|:---|
+|status|int|
+|url|string|url download
+
+**Sample data**
+```javascript
+{
+  "status": 1,
+  "url": "https://www.dropbox.com/s/8evd7wkrvl260a7/e7ba5ff83a85e414ece584b0cce3319fd05708d9c9f6612abeb229a37603c02e.zip?dl=1"
+}
 ```
 --
 
