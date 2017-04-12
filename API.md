@@ -113,6 +113,7 @@ Request method: **POST**
 |Name|Type|Header|Require|Descriptions|
 |:---|:---|:---:|:---:|:---|
 |filename|string|||e7ba5ff83a85e414ece584b0cce3319fd05708d9c9f6612abeb229a37603c02e|
+|sv|int|||1: DROPBOX; 2: GITHUB, 3: FIREBASE|
 
 **Return value**
 
