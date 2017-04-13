@@ -224,3 +224,6 @@ defaultConfig {
 
 # icon app
 copy toàn bộ thư mục ở thư mục: **/icon/android** replace vào thư mục **/build/jsb-binary/frameworks/runtime-src/proj.android-studio/app/res**
+
+# Install firebsae
+https://github.com/MaVuong/TestCocosJS/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t-firebase-cho-android
