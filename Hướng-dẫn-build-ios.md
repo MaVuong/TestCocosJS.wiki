@@ -60,3 +60,6 @@ NSArray *inapps = [NSArray arrayWithObjects:@"com.vkids.abcsong.fullcontent", @"
 ```
 
 9. sử dụng splashscene và icon ở thư mục: **/icon/ios**
+
+# Install firebase
+https://github.com/MaVuong/TestCocosJS/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-t%C3%ADch-h%E1%BB%A3p-firebase-cho-iOS
