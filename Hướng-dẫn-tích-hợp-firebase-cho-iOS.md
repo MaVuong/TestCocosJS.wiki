@@ -1,4 +1,7 @@
 1. tải file **GoogleService-Info.plist** xuống và kéo vào project xcode
+
+File **GoogleService-Info.plist** đã được tải về và đặt trong thư mục: **/NativeLib/firebase**
+
 2. làm theo hướng dẫn sau
 
 <img width="664" alt="setup_firebase" src="https://cloud.githubusercontent.com/assets/6611502/25026533/00040512-20d1-11e7-9c5b-427fae908981.png">
