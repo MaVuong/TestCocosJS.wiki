@@ -21,3 +21,5 @@ dependencies {
     compile 'com.google.firebase:firebase-messaging:10.2.1'
 }
 ```
+chi tiết hướng dẫn tích hợp notification for android tại đây:
+https://firebase.google.com/docs/notifications/android/console-audience
