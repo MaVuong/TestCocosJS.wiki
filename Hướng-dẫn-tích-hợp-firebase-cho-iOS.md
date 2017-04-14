@@ -41,6 +41,12 @@ import filebase vào project
 }
 ```
 
+## Notification
+
+để sử dụng notification cho ios cần phải add thêm **UserNotifications.framework** vào project
+
+xem thêm cách setup notification for ios tại đây: https://firebase.google.com/docs/notifications/ios/console-audience
+
 ## Podfile mẫu
 ```
 # Uncomment the next line to define a global platform for your project
