@@ -40,3 +40,27 @@ import filebase vào project
     return YES;
 }
 ```
+
+## Podfile mẫu
+```
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '9.0'
+
+target 'TestCocosJS-desktop' do
+  # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+  # use_frameworks!
+
+  # Pods for TestCocosJS-desktop
+
+end
+
+target 'TestCocosJS-mobile' do
+  # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+  # use_frameworks!
+
+  # Pods for TestCocosJS-mobile
+  pod 'Firebase/Core'
+  pod 'Firebase/Messaging'
+end
+
+```
