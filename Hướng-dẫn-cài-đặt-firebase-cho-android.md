@@ -11,3 +11,13 @@ File google-services.json được đặt trong thư mục: **/NativeLib/firebas
 
 ## Step 3
 <img width="667" alt="3" src="https://cloud.githubusercontent.com/assets/6611502/25027360/387096a4-20d6-11e7-9434-ba5de491fc97.png">
+
+# Notifications
+
+thêm 2 package này để sử dụng notification
+```
+dependencies {
+    compile 'com.google.firebase:firebase-core:10.2.1'
+    compile 'com.google.firebase:firebase-messaging:10.2.1'
+}
+```
